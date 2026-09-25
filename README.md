@@ -37,6 +37,9 @@ I love `Web Development` and am constantly trying to build new things and learn 
 
 
 ![Python](https://img.shields.io/badge/-Python-000?style=for-the-badge&logo=python)
+![NumPy](https://img.shields.io/badge/-NumPy-000?style=for-the-badge&logo=numpy)
+![Pandas](https://img.shields.io/badge/-Pandas-000?style=for-the-badge&logo=pandas)
+![MatPlotLib](https://img.shields.io/badge/-MatPlotLib-000?style=for-the-badge&logo=python)
 
 
 ![Git](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=git)
@@ -57,6 +60,6 @@ I love `Web Development` and am constantly trying to build new things and learn 
 + [![ReplIt](https://img.shields.io/badge/-ReplIt-000?style=for-the-badge&logo=ReplIt)](https://replit.com/@aryan-tayal)
 
 ---
-*PS : I also like building `IoT` based projects using `Arduino` and `ESP32`*
+I also build **IOT** projects using Arduino and ESP32 microcontrollers.
 
 
