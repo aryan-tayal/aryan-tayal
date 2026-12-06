@@ -1,7 +1,7 @@
-### 👋 Hi, I’m @aryan-tayal 🍔
+### 👋 Hi, I’m @aryan-tayal
 
 ---
-I love `Web Development` and am constantly trying to build new things and learn new technology.
+I love `Web Development`, `UI/UX` and `IoT` and am constantly trying to build new things and learn new technology.
 
 ---
 #### Github Stats
@@ -45,6 +45,9 @@ I love `Web Development` and am constantly trying to build new things and learn 
 ![Git](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github)
 
+![Arduino](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=arduino)
+![ESP32](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=espressif)
+
 ---
 #### Currently Learning 🌱 : 
 
@@ -58,8 +61,5 @@ I love `Web Development` and am constantly trying to build new things and learn 
 #### Social Links 🤖 : 
 + [![CodePen](https://img.shields.io/badge/-CodePen-000?style=for-the-badge&logo=codepen)](https://codepen.io/aryancodeworm)
 + [![ReplIt](https://img.shields.io/badge/-ReplIt-000?style=for-the-badge&logo=ReplIt)](https://replit.com/@aryan-tayal)
-
----
-I also build **IOT** projects using Arduino and ESP32 microcontrollers.
 
 
