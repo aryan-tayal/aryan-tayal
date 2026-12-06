@@ -56,7 +56,7 @@ I love `Web Development` and am constantly trying to build new things and learn 
 
 ---
 #### Social Links 🤖 : 
-+ Very Active on [![CodePen](https://img.shields.io/badge/-CodePen-000?style=for-the-badge&logo=codepen)](https://codepen.io/aryancodeworm)
++ [![CodePen](https://img.shields.io/badge/-CodePen-000?style=for-the-badge&logo=codepen)](https://codepen.io/aryancodeworm)
 + [![ReplIt](https://img.shields.io/badge/-ReplIt-000?style=for-the-badge&logo=ReplIt)](https://replit.com/@aryan-tayal)
 
 ---
