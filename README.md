@@ -45,8 +45,8 @@ I love `Web Development`, `UI/UX` and `IoT` and am constantly trying to build ne
 ![Git](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github)
 
-![Arduino](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=arduino)
-![ESP32](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=espressif)
+![Arduino](https://img.shields.io/badge/-Arduino-000?style=for-the-badge&logo=arduino)
+![ESP32](https://img.shields.io/badge/-ESP32-000?style=for-the-badge&logo=espressif)
 
 ---
 #### Currently Learning 🌱 : 
